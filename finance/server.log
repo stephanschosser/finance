@@ -1,0 +1,8 @@
+nohup: ignoring input
+INFO:     Started server process [1998]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:44996 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45042 - "GET /api/categories/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45070 - "POST /api/transactions/ HTTP/1.1" 201 Created
